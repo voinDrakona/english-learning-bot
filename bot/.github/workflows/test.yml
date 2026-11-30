@@ -1,0 +1,30 @@
+name: checks
+on: [push, pull_request]
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: test
+          POSTGRES_PASSWORD: test
+          POSTGRES_DB: english_bot_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U test -d english_bot_test"
+          --health-interval 5s --health-timeout 3s --health-retries 12
+    env:
+      TEST_DATABASE_URL: postgresql+asyncpg://test:test@localhost:5432/english_bot_test
+      DATABASE_URL: postgresql+asyncpg://test:test@localhost:5432/english_bot_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -r requirements-dev.lock && pip install --no-deps -e .
+      - run: alembic upgrade head
+      - run: alembic check
+      - run: ruff check . && ruff format --check .
+      - run: pytest -q

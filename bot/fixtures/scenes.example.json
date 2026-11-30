@@ -1,0 +1,20 @@
+{
+  "movies": [
+    {
+      "title": "ЗАМЕНИТЕ на название вашего фильма или сериала",
+      "file_name": "example.mp4",
+      "subtitles": [
+        {
+          "start_time_ms": 10000,
+          "end_time_ms": 13000,
+          "text_en": "I will look after my brother.",
+          "text_ru": "Я присмотрю за своим братом.",
+          "expressions": [
+            {"expression": "look after", "surface": "look after"},
+            {"expression": "brother", "surface": "brother"}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+name: english-bot
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - ffmpeg
+  - pip:
+      - -r requirements.lock
+      - -e .

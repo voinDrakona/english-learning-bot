@@ -1,0 +1,702 @@
+[
+  {
+    "id": "A1-01",
+    "expression": "bank",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-02",
+    "expression": "light",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-03",
+    "expression": "right",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-04",
+    "expression": "kind",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-05",
+    "expression": "match",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-06",
+    "expression": "date",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-07",
+    "expression": "fair",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-08",
+    "expression": "mean",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-09",
+    "expression": "fine",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-10",
+    "expression": "spring",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-11",
+    "expression": "watch",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-12",
+    "expression": "read",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-13",
+    "expression": "record",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-14",
+    "expression": "look after",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-15",
+    "expression": "look for",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-16",
+    "expression": "look up",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-17",
+    "expression": "give up",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-18",
+    "expression": "take off",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-19",
+    "expression": "put on",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-20",
+    "expression": "get along with",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-21",
+    "expression": "run out of",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-22",
+    "expression": "take care of",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-23",
+    "expression": "come across",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-24",
+    "expression": "find out",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A1-25",
+    "expression": "turn down",
+    "level": "A1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-01",
+    "expression": "bank",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-02",
+    "expression": "light",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-03",
+    "expression": "right",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-04",
+    "expression": "kind",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-05",
+    "expression": "match",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-06",
+    "expression": "date",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-07",
+    "expression": "fair",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-08",
+    "expression": "mean",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-09",
+    "expression": "fine",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-10",
+    "expression": "spring",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-11",
+    "expression": "watch",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-12",
+    "expression": "read",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-13",
+    "expression": "record",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-14",
+    "expression": "look after",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-15",
+    "expression": "look for",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-16",
+    "expression": "look up",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-17",
+    "expression": "give up",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-18",
+    "expression": "take off",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-19",
+    "expression": "put on",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-20",
+    "expression": "get along with",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-21",
+    "expression": "run out of",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-22",
+    "expression": "take care of",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-23",
+    "expression": "come across",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-24",
+    "expression": "find out",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "A2-25",
+    "expression": "turn down",
+    "level": "A2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-01",
+    "expression": "bank",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-02",
+    "expression": "light",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-03",
+    "expression": "right",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-04",
+    "expression": "kind",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-05",
+    "expression": "match",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-06",
+    "expression": "date",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-07",
+    "expression": "fair",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-08",
+    "expression": "mean",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-09",
+    "expression": "fine",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-10",
+    "expression": "spring",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-11",
+    "expression": "watch",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-12",
+    "expression": "read",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-13",
+    "expression": "record",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-14",
+    "expression": "look after",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-15",
+    "expression": "look for",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-16",
+    "expression": "look up",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-17",
+    "expression": "give up",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-18",
+    "expression": "take off",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-19",
+    "expression": "put on",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-20",
+    "expression": "get along with",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-21",
+    "expression": "run out of",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-22",
+    "expression": "take care of",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-23",
+    "expression": "come across",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-24",
+    "expression": "find out",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B1-25",
+    "expression": "turn down",
+    "level": "B1",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-01",
+    "expression": "bank",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-02",
+    "expression": "light",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-03",
+    "expression": "right",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-04",
+    "expression": "kind",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-05",
+    "expression": "match",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-06",
+    "expression": "date",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-07",
+    "expression": "fair",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-08",
+    "expression": "mean",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-09",
+    "expression": "fine",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-10",
+    "expression": "spring",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-11",
+    "expression": "watch",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-12",
+    "expression": "read",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-13",
+    "expression": "record",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-14",
+    "expression": "look after",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-15",
+    "expression": "look for",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-16",
+    "expression": "look up",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-17",
+    "expression": "give up",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-18",
+    "expression": "take off",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-19",
+    "expression": "put on",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-20",
+    "expression": "get along with",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-21",
+    "expression": "run out of",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-22",
+    "expression": "take care of",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-23",
+    "expression": "come across",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-24",
+    "expression": "find out",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "B2-25",
+    "expression": "turn down",
+    "level": "B2",
+    "human_verdict": null,
+    "notes": ""
+  }
+]

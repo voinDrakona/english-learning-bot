@@ -1,0 +1,327 @@
+[
+  {
+    "id": "select_translation-1",
+    "action": "select_translation",
+    "expression": "bank",
+    "requested_translation": "берег",
+    "context_en": null,
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "select_translation-2",
+    "action": "select_translation",
+    "expression": "light",
+    "requested_translation": "свет",
+    "context_en": null,
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "select_translation-3",
+    "action": "select_translation",
+    "expression": "match",
+    "requested_translation": "спичка",
+    "context_en": null,
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "select_translation-4",
+    "action": "select_translation",
+    "expression": "date",
+    "requested_translation": "свидание",
+    "context_en": null,
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "select_translation-5",
+    "action": "select_translation",
+    "expression": "spring",
+    "requested_translation": "пружина",
+    "context_en": null,
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "manual_translation-1",
+    "action": "manual_translation",
+    "expression": "bank",
+    "requested_translation": "берег",
+    "context_en": null,
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "manual_translation-2",
+    "action": "manual_translation",
+    "expression": "light",
+    "requested_translation": "свет",
+    "context_en": null,
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "manual_translation-3",
+    "action": "manual_translation",
+    "expression": "match",
+    "requested_translation": "спичка",
+    "context_en": null,
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "manual_translation-4",
+    "action": "manual_translation",
+    "expression": "date",
+    "requested_translation": "свидание",
+    "context_en": null,
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "manual_translation-5",
+    "action": "manual_translation",
+    "expression": "spring",
+    "requested_translation": "пружина",
+    "context_en": null,
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "context_meaning-1",
+    "action": "context_meaning",
+    "expression": "bank",
+    "context_en": "We sat on the river bank.",
+    "expected_translation_ru": "берег",
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "context_meaning-2",
+    "action": "context_meaning",
+    "expression": "light",
+    "context_en": "This bag is very light.",
+    "expected_translation_ru": "лёгкий",
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "context_meaning-3",
+    "action": "context_meaning",
+    "expression": "match",
+    "context_en": "Please light a match for me.",
+    "expected_translation_ru": "спичка",
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "context_meaning-4",
+    "action": "context_meaning",
+    "expression": "date",
+    "context_en": "These dates taste very sweet.",
+    "expected_translation_ru": "финик",
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "context_meaning-5",
+    "action": "context_meaning",
+    "expression": "spring",
+    "context_en": "We drank water from the spring.",
+    "expected_translation_ru": "родник",
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "context_preposition-1",
+    "action": "context_preposition",
+    "expression": "look",
+    "context_en": "I look after my brother.",
+    "expected_expression": "look after",
+    "expected_translation_ru": "присматривать",
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "context_preposition-2",
+    "action": "context_preposition",
+    "expression": "look",
+    "context_en": "I look for my keys.",
+    "expected_expression": "look for",
+    "expected_translation_ru": "искать",
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "context_preposition-3",
+    "action": "context_preposition",
+    "expression": "look",
+    "context_en": "I look up the word.",
+    "expected_expression": "look up",
+    "expected_translation_ru": "искать в словаре",
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "context_preposition-4",
+    "action": "context_preposition",
+    "expression": "look",
+    "context_en": "I look into the problem.",
+    "expected_expression": "look into",
+    "expected_translation_ru": "исследовать",
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  },
+  {
+    "id": "context_preposition-5",
+    "action": "context_preposition",
+    "expression": "look",
+    "context_en": "I look at the picture.",
+    "expected_expression": "look at",
+    "expected_translation_ru": "смотреть на",
+    "check": [
+      "preview",
+      "cancel_preserves_original",
+      "replace_resets_schedule",
+      "save_separately_preserves_original",
+      "API_failure_preserves_original"
+    ],
+    "human_verdict": null,
+    "notes": ""
+  }
+]

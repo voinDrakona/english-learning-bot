@@ -1,0 +1,44 @@
+......s.s.s.s.s.s.s.s.s.s.s............................................. [ 43%]
+..........................s.s..s.s.s.s.s.s.s........ssssssss.s.s.s.s.s.s [ 87%]
+.s.s.s.s.s.s.sssss.s                                                     [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_bot.py:104: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_bot.py:123: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_bot.py:145: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_bot.py:160: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_bot.py:176: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_bot.py:185: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_bot.py:199: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_bot.py:206: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_bot.py:223: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_bot.py:231: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_bot.py:245: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_media.py:60: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_media.py:70: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_media.py:155: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_reminders.py:24: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_reminders.py:29: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_reminders.py:40: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_reminders.py:48: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_reminders.py:57: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_reminders.py:63: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [8] tests/test_reminders.py:87: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:12: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:30: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:50: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:63: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:87: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:101: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:111: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:134: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:152: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:164: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:170: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:207: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:217: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:228: Row-lock concurrency is tested on PostgreSQL only
+SKIPPED [1] tests/test_repository.py:226: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:241: Concurrent writer locks require PostgreSQL
+SKIPPED [1] tests/test_repository.py:239: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+SKIPPED [1] tests/test_repository.py:249: TEST_DATABASE_URL is not configured; PostgreSQL concurrency requires CI/local server
+118 passed, 46 skipped in 21.95s
